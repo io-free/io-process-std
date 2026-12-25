@@ -5,12 +5,12 @@ version = 4
 [[package]]
 name = "io-free"
 version = "0.1.0"
-source = "git+https://github.com/pimalaya/io-free?branch=master#0492a3abdaec6061af9433c20178429fd9d0c25c"
+source = "git+https://github.com/pimalaya/io-free?branch=master#1d9f95f58ca6794785e0e0cbd3f7a885db403be5"
 
 [[package]]
 name = "io-process"
 version = "0.1.0"
-source = "git+https://github.com/pimalaya/io-process?branch=master#b34323a7a04a4999c14ea762f153456e6f00111d"
+source = "git+https://github.com/pimalaya/io-process?branch=master#45da1220f3d4d97a6bf76e5031d0a748c657645e"
 dependencies = [
  "io-free",
 ]
