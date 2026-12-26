@@ -10,7 +10,7 @@ categories = ["os"]
 keywords = ["pimalaya", "io-free", "process", "host", "std"]
 homepage = "https://pimalaya.org"
 documentation = "https://docs.rs/io-process-std/latest/io_process_std"
-repository = "https://github.com/pimalaya/io-process-std"
+repository = "https://github.com/io-free/io-process-std"
 
 [package.metadata.docs.rs]
 all-features = true
@@ -22,5 +22,5 @@ io-process = { version = "0.1", default-features = false }
 log = { version = "0.4", default-features = false }
 
 [patch.crates-io]
-io-free = { git = "https://github.com/pimalaya/io-free", branch = "master" }
-io-process = { git = "https://github.com/pimalaya/io-process", branch = "master" }
+io-free = { git = "https://github.com/io-free/io-free", branch = "master" }
+io-process = { git = "https://github.com/io-free/io-process", branch = "master" }

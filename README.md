@@ -2,7 +2,7 @@
 
 Blocking std host of the io-process requests
 
-The process module of an [io-free](https://github.com/pimalaya/io-free) application's catalogue, answering the [io-process](https://github.com/pimalaya/io-process) request on std: a program run to its end with `std::process`. An application names it in its `app!` and runs every protocol's coroutines on the `App` it gets; a host of another runtime runs it on its blocking pool.
+The process module of an [io-free](https://github.com/io-free/io-free) application's catalogue, answering the [io-process](https://github.com/io-free/io-process) request on std: a program run to its end with `std::process`. An application names it in its `app!` and runs every protocol's coroutines on the `App` it gets; a host of another runtime runs it on its blocking pool.
 
 ```rust
 use io_free::{app, io::Io, run::Run, vocab::Yields};
